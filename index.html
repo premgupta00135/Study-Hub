@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Study Notes</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#notes">My Notes</a>
+            <a href="#add">Add Notes</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Your Learning Journey Starts Here!</h1>
+        <p>Organize your notes. Learn better. Score higher.</p>
+
+        <input type="text" id="searchInput"
+        placeholder="Search your notes..."
+        onkeyup="searchNotes()">
+    </section>
+
+    <section class="container" id="notes">
+        <h2>My Study Notes</h2>
+
+        <div class="notes-container" id="notesContainer">
+        </div>
+    </section>
+
+    <section class="container add-section" id="add">
+        <h2>Add New Notes</h2>
+
+        <form id="notesForm">
+            <input type="text" id="title"
+            placeholder="Enter note title" required>
+
+            <select id="subject" required>
+                <option value="">Select Subject</option>
+                <option>Mathematics</option>
+                <option>Physics</option>
+                <option>Chemistry</option>
+                <option>Biology</option>
+                <option>Python</option>
+                <option>C Programming</option>
+                <option>C++</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="description"
+            placeholder="Write your notes here..."
+            required></textarea>
+
+            <button type="submit">Add Note</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>StudyNotes | Learn Smart, Grow Smart</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

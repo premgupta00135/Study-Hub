@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: #ffffff;
+}
+
+/* Header */
+header {
+    background: #171717;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Hero Section */
+.hero {
+    background: #111111;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #cccccc;
+}
+
+.hero input {
+    width: 60%;
+    padding: 15px;
+    background: #252525;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.hero input::placeholder {
+    color: #aaaaaa;
+}
+
+/* Main Containers */
+.container {
+    padding: 45px 8%;
+}
+
+.container h2 {
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* Notes Cards */
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.note-card {
+    background: #1c1c1c;
+    color: white;
+    padding: 22px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.note-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+}
+
+.note-card h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.note-card p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+    color: #cccccc;
+    overflow-wrap: anywhere;
+}
+
+.subject {
+    color: #60a5fa;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+/* Add Notes Section */
+.add-section {
+    background: #1c1c1c;
+    color: white;
+    margin: 20px 8%;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 13px;
+    background: #292929;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #aaaaaa;
+}
+
+form select option {
+    background: #292929;
+    color: white;
+}
+
+form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* Add Button */
+form button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background: #1d4ed8;
+}
+
+/* Footer */
+footer {
+    background: #171717;
+    color: #cccccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 1px solid #333;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero input {
+        width: 90%;
+    }
+
+    .add-section {
+        margin: 15px;
+    }
+}
